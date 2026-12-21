@@ -19,6 +19,7 @@
 
 #### 🔨 Latest Pull Requests I published
 
+- [fix(active-push): 合并同步就绪确认并修复百节点集群激活与冷历史回填瓶颈](https://github.com/tzdb/corrosion/pull/1) on [tzdb/corrosion](https://github.com/tzdb/corrosion) (today)
 
 #### ⭐ Recent stars
 
@@ -30,9 +31,9 @@
 
 #### 👯 Check out my recent followers
 
+- [Guorandol](https://github.com/Guorandol)
 - [SereinSos](https://github.com/SereinSos)
 - [shahidazam2020-oss](https://github.com/shahidazam2020-oss)
 - [FBCD1012](https://github.com/FBCD1012)
 - [kpopdev](https://github.com/kpopdev)
-- [Dvurechensky](https://github.com/Dvurechensky)
 
